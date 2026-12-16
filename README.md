@@ -46,6 +46,7 @@
 - [SPDX](https://spdx.dev) - Linux Foundation SBOM standard (ISO/IEC 5962).
 - [Syft](https://github.com/anchore/syft) - Open-source SBOM generator for projects and container images.
 - [Grype](https://github.com/anchore/grype) - Open-source vulnerability scanner for SBOMs and images.
+- [CRAVigil EU CRA SBOM & KEV Check](https://github.com/zybric/cravigil-sbom-action) - MIT-licensed, zero-dependency GitHub Action checking CycloneDX/SPDX SBOMs and lockfiles against CISA KEV, ENISA EUVD, OSV.dev, and BSI TR-03183-2 with optional SARIF 2.1.0 output.
 
 ## Community
 
