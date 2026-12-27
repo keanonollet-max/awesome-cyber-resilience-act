@@ -37,6 +37,7 @@
 
 - [Nordchecks](https://nordchecks.com/product) - CRA compliance tool for small teams: SBOM, daily vulnerability monitoring, 24h reporting setup and technical documentation.
 - [sbomify](https://sbomify.com) - SBOM management and sharing platform with CRA workflows.
+- [CRAComply](https://cracomply.pages.dev/) - Client-side EU CRA readiness workspace with SBOM generation (CycloneDX 1.6 / SPDX 2.3), OSV + CISA KEV triage, license checks, and optional offline documentation kit.
 - [Dependency-Track](https://dependencytrack.org) - OWASP open-source component analysis platform.
 - [OSV.dev](https://osv.dev) - Open vulnerability database with a free API for matching components against known CVEs.
 
