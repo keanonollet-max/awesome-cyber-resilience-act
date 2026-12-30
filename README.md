@@ -39,6 +39,7 @@
 - [sbomify](https://sbomify.com) - SBOM management and sharing platform with CRA workflows.
 - [Dependency-Track](https://dependencytrack.org) - OWASP open-source component analysis platform.
 - [OSV.dev](https://osv.dev) - Open vulnerability database with a free API for matching components against known CVEs.
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Free, local-first SCA scanner that traces vulnerable dependency copies back to the direct dependency you control; desktop app, CLI and editor extension.
 
 ## SBOM Standards & Tooling
 
